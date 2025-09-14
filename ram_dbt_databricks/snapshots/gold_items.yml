@@ -1,0 +1,12 @@
+snapshots:
+  - name: gold_items
+    description: "Snapshot of items table with SCD Type 2 implementation"
+    relation: ref('source_gold_items')
+    config:
+      schema: gold
+      database: dbt_dev
+      strategy: timestamp
+      updated_at: updatedate
+      unique_key: id
+      dbt_valid_to_current: "to_date('9999-12-31')"
+      
