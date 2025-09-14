@@ -1,0 +1,51 @@
+[0m18:53:25.119931 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 18:53:25.339017 | 74a942c9-d07b-4961-9f7e-be3d9715d114 ==============================
+[0m18:53:25.339017 [info ] [MainThread]: Running with dbt=1.10.11
+[0m18:53:25.340319 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt init', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\Ramesh Gurikani\\.dbt', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m18:54:17.551446 [debug] [MainThread]: Starter project path: C:\ramgur_dbt\.venv\Lib\site-packages\dbt\include\starter_project
+[0m18:54:17.608308 [info ] [MainThread]: 
+Your new dbt project "ram_dbt_databricks" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m18:54:17.609552 [info ] [MainThread]: Setting up your profile.
+[0m18:55:48.156668 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m18:55:48.156668 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m18:55:48.158178 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m19:03:05.235827 [info ] [MainThread]: Profile ram_dbt_databricks written to C:\Users\Ramesh Gurikani\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m19:03:05.237739 [debug] [MainThread]: Command `dbt init` succeeded at 19:03:05.237739 after 580.21 seconds
+[0m19:03:05.237739 [debug] [MainThread]: Flushing usage events
+[0m19:03:32.935401 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 19:03:33.127676 | f5742170-517b-497f-80cc-b89159ffc03e ==============================
+[0m19:03:33.127676 [info ] [MainThread]: Running with dbt=1.10.11
+[0m19:03:33.129084 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'C:\\Users\\Ramesh Gurikani\\.dbt', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt debug', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'printer_width': '80', 'log_path': 'logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m19:03:33.165712 [info ] [MainThread]: dbt version: 1.10.11
+[0m19:03:33.166845 [info ] [MainThread]: python version: 3.12.8
+[0m19:03:33.166845 [info ] [MainThread]: python path: C:\ramgur_dbt\.venv\Scripts\python.exe
+[0m19:03:33.167851 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m19:03:36.069572 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m19:03:36.069572 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m19:03:36.071084 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m19:03:36.282051 [info ] [MainThread]: Using profiles dir at C:\Users\Ramesh Gurikani\.dbt
+[0m19:03:36.282051 [info ] [MainThread]: Using profiles.yml file at C:\Users\Ramesh Gurikani\.dbt\profiles.yml
+[0m19:03:36.290957 [info ] [MainThread]: Using dbt_project.yml file at C:\ramgur_dbt\dbt_project.yml
+[0m19:03:36.290957 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m19:03:36.292189 [debug] [MainThread]: Command `dbt debug` failed at 19:03:36.292189 after 3.42 seconds
+[0m19:03:36.293191 [debug] [MainThread]: Flushing usage events
