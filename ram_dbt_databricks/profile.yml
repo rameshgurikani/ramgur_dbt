@@ -22,3 +22,14 @@ ram_dbt_databricks:
       token: dapi794b2e1ef6ed19c3e3d982fe57253dc3
       type: databricks
   target: dev
+ram_dbt_databricks:
+  outputs:
+    prod:
+      catalog: dbt_prod
+      host: dbc-a6ed4a85-cd03.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/58334e2964e02744
+      schema: default
+      threads: 1
+      token: dapi794b2e1ef6ed19c3e3d982fe57253dc3
+      type: databricks
+  target: prod
